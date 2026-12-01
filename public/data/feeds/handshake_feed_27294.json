@@ -1,7 +1,19 @@
 {
   "feedId": "handshake_feed_27294",
-  "syncedAt": "2026-11-29T21:29:04.107Z",
+  "syncedAt": "2026-12-01T04:16:48.913Z",
   "jobs": [
+    {
+      "id": "gid://handshake/Job/12003856",
+      "feedId": "handshake_feed_27294",
+      "feedName": "On-Campus Federal Work Study Jobs",
+      "title": "Front Office Support – Student Assistant FWS at CSUN 10185 - Career Center",
+      "description": "Employer: CSUN 10185 - Career Center Expires: 12/19/2026 PURPOSE:Guest Services strives to further the mission of the Career Center bydirecting students, alumni, faculty, staff, and the community to theappropriate services. DUTIES:• Customer service to engage students in the Career Development Process.• Answer phones, emails, direct calls, and visitors (in person and virtually) to services, and scheduleappointments• Maintain the career resource area and books.• Help with projects such as entering data in an Excel spreadsheet, creatingflyers, and email communications. Faxing, filing, and photocopying jobdescriptions.Other office duties as assigned. QUALIFICATIONS:Personable and organized. Must be able to work as part of a team and in a busy office setting. Willing to learn how to interact with customers in a professional manner. Computer-program efficient, willing to train (Word, Excel, PowerPoint, etc.). Dependability and punctuality are a must. HOURS: Up to 20 per week SALARY: $16.90 per hour CLASSIFICATION: I LENGTH OF FWS APPOINTMENT: Fall through May 15. Any employment beyond May 15 is outside of the FWS program. May be renewed annually based on FWS eligibility.Department ID #: 10185",
+      "pubDate": "Wed, 18 Nov 2026 20:41:40 +0000",
+      "applyUrl": "https://csun.joinhandshake.com/jobs/12003856/share_preview",
+      "sourceUrl": "https://csun.joinhandshake.com/external_feeds/27294/public.rss?token=f28CbJXfjIV06P6JVXUClJ5o9fH02sk7d9pNKC_KIzFRGqrVyu0aYQ",
+      "employer": "CSUN 10185 - Career Center",
+      "expiresAt": "12/19/2026"
+    },
     {
       "id": "gid://handshake/Job/11948807",
       "feedId": "handshake_feed_27294",
