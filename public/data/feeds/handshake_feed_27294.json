@@ -1,6 +1,6 @@
 {
   "feedId": "handshake_feed_27294",
-  "syncedAt": "2026-12-09T00:22:57.123Z",
+  "syncedAt": "2026-12-10T04:43:20.666Z",
   "jobs": [
     {
       "id": "gid://handshake/Job/12003856",
@@ -13,18 +13,6 @@
       "sourceUrl": "https://csun.joinhandshake.com/external_feeds/27294/public.rss?token=f28CbJXfjIV06P6JVXUClJ5o9fH02sk7d9pNKC_KIzFRGqrVyu0aYQ",
       "employer": "CSUN 10185 - Career Center",
       "expiresAt": "12/19/2026"
-    },
-    {
-      "id": "gid://handshake/Job/11801063",
-      "feedId": "handshake_feed_27294",
-      "feedName": "On-Campus Federal Work Study Jobs",
-      "title": "FWS: 3D Simulation & Research Student Assistant at CSUN 10112- David Nazarian College of Business and Economics- SOM",
-      "description": "Employer: CSUN 10112- David Nazarian College of Business and Economics- SOM Expires: 01/31/2027 Purpose: The student will conduct research to assist the faculty with developing Simulation and 3D Visualization models for current practices and new technologies in Maritime Container Terminals.Duties: The student will work under supervision of Professor Asef-Vaziri. They will first learn a 3D Emulation and Simulation software including AutoMod and if needed FlexSim, and gradually develop 3D Vitalization and Simulation models for existing objects, equipment, technologies, processes, new concepts and ideas in Maritime Container terminals based on the data in San Pedro Bay Ports. Training on the simulation software and project-specific modeling will be provided.Qualifications: Qualified for Federal Work Study (FWS) financial aid through CSUN Student Employment Programs. It is required that the student has already completed the administrative process of FWS qualification and working on the CSUN campus.Undergraduate students who will be at CSUN until May 2029. The student must remain a CSUN student for at least 1.5 years or more.GPA above 3.75.Interest in leaning a 3D simulation/animation software and developing material handling and logistics models.Hours: This position is scheduled up to 10 hours per week. Required: 1-hour weekly meetings on Mondays with the hiring facultyClassification: Class IIPay Rate: The compensation for this position is $18 per hour.Dept. ID#: Systems & Operations ManagementLength of FWS Appointment: January to May 14th annually. Any employment beyond May 14th is outside of the FWS program. May be renewed annually based on FWS eligibility.",
-      "pubDate": "Mon, 26 Oct 2026 22:15:44 +0000",
-      "applyUrl": "https://csun.joinhandshake.com/jobs/11801063/share_preview",
-      "sourceUrl": "https://csun.joinhandshake.com/external_feeds/27294/public.rss?token=f28CbJXfjIV06P6JVXUClJ5o9fH02sk7d9pNKC_KIzFRGqrVyu0aYQ",
-      "employer": "CSUN 10112- David Nazarian College of Business and Economics- SOM",
-      "expiresAt": "01/31/2027"
     },
     {
       "id": "gid://handshake/Job/11648429",
