@@ -1,7 +1,19 @@
 {
   "feedId": "handshake_feed_27294",
-  "syncedAt": "2026-12-14T04:40:28.448Z",
+  "syncedAt": "2026-12-15T11:00:52.646Z",
   "jobs": [
+    {
+      "id": "gid://handshake/Job/12136616",
+      "feedId": "handshake_feed_27294",
+      "feedName": "On-Campus Federal Work Study Jobs",
+      "title": "FWS: Receptionist Desk Assistant 1 at CSUN 10050 - University Library",
+      "description": "Employer: CSUN 10050 - University Library Expires: 02/28/2027 DEPARTMENT ID: 10049POSITION: Receptionist Desk Assistant IPURPOSE: The mission of the University Library is to support the diverse information needs of our academic community through the delivery of relevant library resources and services, partnerships with CSUN faculty and staff in the education of our students, and the development of information competence and research skills that will prepare students for lifelong success in the digital age.DUTIES: Welcome and greet visitors in a warm and friendly manner at the Library Administration office, answer and direct phone calls in a polite manner, take concise messages, operate standard office equipment on a regular basis: computer, copy machine, take inventory of supplies and restock as needed. Performs other duties as assigned.QUALIFICATIONS: Good communication, and interpersonal skills, customer service experience, punctual, strong phone skills, detail-oriented, proficient in Microsoft Office.SALARY: $16.90-$18.90HOURS/WEEK: 20 hours per week.CLASSIFICATION: 1FWS LENGTH OF EMPLOYMENT: Fall through May 15. Any employment beyond May 15 is outside of the FWS program. May be renewed annually based on FWS eligibility.(Non-FWS hours are available during summer months May-July)",
+      "pubDate": "Sat, 5 Dec 2026 01:04:33 +0000",
+      "applyUrl": "https://csun.joinhandshake.com/jobs/12136616/share_preview",
+      "sourceUrl": "https://csun.joinhandshake.com/external_feeds/27294/public.rss?token=f28CbJXfjIV06P6JVXUClJ5o9fH02sk7d9pNKC_KIzFRGqrVyu0aYQ",
+      "employer": "CSUN 10050 - University Library",
+      "expiresAt": "02/28/2027"
+    },
     {
       "id": "gid://handshake/Job/12003856",
       "feedId": "handshake_feed_27294",
