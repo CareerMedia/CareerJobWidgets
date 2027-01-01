@@ -1,6 +1,6 @@
 {
   "feedId": "handshake_feed_27294",
-  "syncedAt": "2026-12-31T20:43:06.879Z",
+  "syncedAt": "2027-01-01T21:02:38.262Z",
   "jobs": [
     {
       "id": "gid://handshake/Job/12136616",
@@ -49,18 +49,6 @@
       "sourceUrl": "https://csun.joinhandshake.com/external_feeds/27294/public.rss?token=f28CbJXfjIV06P6JVXUClJ5o9fH02sk7d9pNKC_KIzFRGqrVyu0aYQ",
       "employer": "CSUN 10050 - University Library",
       "expiresAt": "05/15/2027"
-    },
-    {
-      "id": "gid://handshake/Job/11067885",
-      "feedId": "handshake_feed_27294",
-      "feedName": "On-Campus Federal Work Study Jobs",
-      "title": "FWS: Supplemental Instruction Leader at CSUN 10090 - Learning Resource Center",
-      "description": "Employer: CSUN 10090 - Learning Resource Center Expires: 01/01/2027 PURPOSE:The Learning Resource Center serves students needing assistance in courses or desiring to improve skills such as reading, writing, note taking, test taking and study strategies — skills necessary for effective university-level learning. The Center also provides services that support, supplement and enrich the University’s regular academic curriculum. DUTIES:Under general supervision of the Supplemental Instruction (SI) Coordinator, the role of an SI Leader is to instruct a one-unit CR/NC study group class that is linked to a specific course section. The SI Leader attends the class lectures for their assigned course instructor and then facilitates two one-hour sessions per week. The sessions are designed to answer students’ questions, present material in new and creative ways, and review material in preparation for exams. QUALIFICATIONS:Sophomore, Junior, Senior, or Graduate students preferred (Qualified Freshman are encouraged to apply)Have an overall GPA of 3.0 or higherDemonstrate a deep understanding of course contentMaintain excellent organizational, communication, time management, and interpersonal skills.Must be enrolled in at least one unit as a matriculated CSUN student HOURS: Up to 20 hours a week. flexible schedule. DEPT ID: 10090, Learning Resource Center CLASSIFICATION: ISA WAGE: $17.86-$23.84 per hour FWS LENGTH OF EMPLOYMENT: August 20, 2025 - May 15, 2026. Renewable each semester.",
-      "pubDate": "Thu, 21 May 2026 16:45:35 +0000",
-      "applyUrl": "https://csun.joinhandshake.com/jobs/11067885/share_preview",
-      "sourceUrl": "https://csun.joinhandshake.com/external_feeds/27294/public.rss?token=f28CbJXfjIV06P6JVXUClJ5o9fH02sk7d9pNKC_KIzFRGqrVyu0aYQ",
-      "employer": "CSUN 10090 - Learning Resource Center",
-      "expiresAt": "01/01/2027"
     }
   ]
 }
